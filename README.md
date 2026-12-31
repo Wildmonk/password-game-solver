@@ -1,3 +1,5 @@
+<img width="1884" height="465" alt="image" src="https://github.com/user-attachments/assets/f28dafd4-90ef-47d6-a591-e453ce59c8dd" align="center"/>
+
 # neal.fun's Password Game Solver
 Neal.fun's Password Game (https://neal.fun/password-game) Solver programmed in Python.
 This program can solve the password game in less than 3 minutes or sometimes even faster, totally depends on real world time.
